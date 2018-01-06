@@ -29,3 +29,4 @@ You can define the minimum version on which MyAAC plugin can be installed like t
 * moved template menus to database, they're now dynamically loaded
 ## v0.8.0 (still in development)
 * added OTS_Account:getCountry(), you don't need to use getCustomField('country') anymore
+* $db->hasTable(table) + $db->hasColumn(table, column), you should be using them now instead of tableExist and fieldExist functions.

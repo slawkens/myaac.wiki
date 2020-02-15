@@ -31,21 +31,7 @@ You can define the minimum version on which MyAAC plugin can be installed like t
 * Admin Panel - Modules showed on Dashboard - for example can be statistics
 * colorful Menus:
 > possibility to define colors and "Open in New Tab" on Template Menus (needs to be supported by Template)
-* new configurables:
-	* env (Environment)
-	* account_create_auto_login (Auto Login after Create Account - Registration)
-	* account_create_character_create (Create Character directly on Create Account page) (@tobi132)
-	* footer_show_load_time (display load time of the page in the footer)
-	* database_socket (Connection via Unix Socket)
-	* database_persistent (Database Persistent Connection)
-	* database_log (Logging of Database Queries)
-	* admin_panel_modules (Modules displayed in Admin Panel Dashboard)
-	* status_timeout, status_interval
-	* smtp_debug (More info about SMTP errors in error.log)
-	* team_display_outfit (Display outfit of the team members on teams page)
-	* highscores_balance (Display highscores by balance)
-	* character_name_min/max_length (Minimum and maximum length of character name)
-	* characters.deleted (display deleted characters on characters page)
+* new configurable: "env" (Environment)
 * comments are now allowed inside plugin json file (php style)
 * new require options for plugins: (look into example.json)
 	* require database version, table or column of the MyAAC schema

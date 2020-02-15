@@ -28,5 +28,43 @@ You can define the minimum version on which MyAAC plugin can be installed like t
 ## v0.7.0
 * moved template menus to database, they're now dynamically loaded
 ## v0.8.0 (still in development)
-* added OTS_Account:getCountry(), you don't need to use getCustomField('country') anymore
-* $db->hasTable(table) + $db->hasColumn(table, column), you should be using them now instead of tableExist and fieldExist functions.
+* Admin Panel - Modules showed on Dashboard - for example can be statistics
+* colorful Menus:
+> possibility to define colors and "Open in New Tab" on Template Menus (needs to be supported by Template)
+* new configurables:
+	* env (Environment)
+	* account_create_auto_login (Auto Login after Create Account - Registration)
+	* account_create_character_create (Create Character directly on Create Account page) (@tobi132)
+	* footer_show_load_time (display load time of the page in the footer)
+	* database_socket (Connection via Unix Socket)
+	* database_persistent (Database Persistent Connection)
+	* database_log (Logging of Database Queries)
+	* admin_panel_modules (Modules displayed in Admin Panel Dashboard)
+	* status_timeout, status_interval
+	* smtp_debug (More info about SMTP errors in error.log)
+	* team_display_outfit (Display outfit of the team members on teams page)
+	* highscores_balance (Display highscores by balance)
+	* character_name_min/max_length (Minimum and maximum length of character name)
+	* characters.deleted (display deleted characters on characters page)
+* comments are now allowed inside plugin json file (php style)
+* new require options for plugins: (look into example.json)
+	* require database version, table or column of the MyAAC schema
+	* require php-extension
+* new hooks: LOGIN, LOGIN_ATTEMPT, LOGOUT, HOOK_ACCOUNT_CREATE_*
+* $cache variable was removed, use ```$cache = Cache::getInstance()``` instead
+* new functions:
+	* config($key), configLua($key)
+	* clearCache()
+	* OTS_Account:
+		* getCountry()
+		* setLastLogin($lastlogin) (@Leesneaks)
+		* setWebFlags(webflags) (@Leesneaks)
+	* OTS_Player:
+		* getAccountId()
+		* countBlessings() (@Leesneaks)
+		* checkBlessings($count) (@Leesneaks)
+	* is_sub_dir (in system/libs/plugins.php)
+	* Twig:
+		* getPlayerLink($name, $generate = true)
+	* removed SQLquote and SQLquery from OTS_Base_DB
+	* Add optional $params param into log_append (will log arrays)

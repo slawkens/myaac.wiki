@@ -1,0 +1,9 @@
+Thanks to our awesome database detection algorithm, we can support most of the distributions out of the box.
+
+Tested to work with:
+* TFS 0.3/0.4
+* TFS 1.x
+* OTHire
+* Avesta
+* OTX Server
+* OTServBR-Global 12x

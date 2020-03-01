@@ -20,7 +20,6 @@
 * i18n support (issue #1 on github)
 	* use some web-based translation tools
 		* most preferably https://weblate.org
-* use bootstrap (https://getbootstrap.com/) for front end elements
 * extend forum
 	* use avatars or player outfits (configurable)
 	* colorful nicknames for different groups
@@ -43,6 +42,7 @@
 * remove all copy-writed content
 
 # 2.0
+* use bootstrap (https://getbootstrap.com/) for front end elements
 * minimum PHP 7.0.0 required - use PHP 7 features
 	* remove cache engines that are not supported by this version of PHP
 * remove signatures, creature images (make a separate plugins for them) - this way we save 2.5mb of space

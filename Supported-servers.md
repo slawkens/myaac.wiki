@@ -7,3 +7,4 @@ Tested to work with:
 * Avesta
 * OTX Server
 * OTServBR-Global 12x
+* Otserv 0.6.3, 0.6.4 and above

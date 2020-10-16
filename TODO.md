@@ -101,3 +101,4 @@
 * migrations: option to downgrade the database
 * suggest name option in create character:
 * https://github.com/nubs/random-name-generator
+* server data editor (web based file manager that shows and allows to edit the data folder)

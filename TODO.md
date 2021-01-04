@@ -3,7 +3,6 @@
 ## 0.*
 
 * support duplicated vocation names with different ids
-* add changelog management interface
 * kathrine tickets - show/hide
 * csrf token protection
 * guild wars support like in Gesior
@@ -26,8 +25,6 @@
 	* better looking pagination (bootstrap) + configurable for each template (look: laravel)
 	* go to the last post
 	* select icon for the topic
-* save plugin configuration in database
-	* table name: myaac_config_plugins, columns: plugin, name, type, default, required, extra (json data, like options for select)
 * plugin auto-update and check-version
 	* needs support from my-aac.org (plugins database)
 * remove tibiacom template, and include it as a plugin

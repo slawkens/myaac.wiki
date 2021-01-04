@@ -2,13 +2,26 @@
 
 ## 0.*
 
+* two factor authentication for TFS 1.x
+* password strength meter for create account page
+    * https://elboletaire.github.io/password-strength-meter/
+    * https://css-tricks.com/password-strength-meter/
+    * https://github.com/MorrisJobke/strengthify
+* better gallery with carousel
+    * that is automatically generated from images in images/gallery folder (no need to upload)
+* load NPCs into file/cache or database, and disallow creating players with NPC names
+* flags/permissions editor as new tab in accounts editor
+    * example flag (for reference): FLAG_CONTENT_MAILER
+    * after done: remember to remove "Website Access:" from account tab
+* maybe we can move serverInfo page to database (Pages) so it can be edited in Admin Panel (check how far possible)
+* cron job run every minute
+    * this allows to gather players stats and make some graphs
+    * HOOK_SERVER_STATUS_CHANGED
 * support duplicated vocation names with different ids
 * kathrine tickets - show/hide
 * csrf token protection
 * guild wars support like in Gesior
-* move rest of the pages to Twig: lostaccount, highscores, etc.
-* add Google ReCAPTCHA to the login page and admin login page
-	* + support for ReCAPTCHA v3
+* move rest of the pages to Twig: lostaccount, etc.
 * separate polls & bugtracker from the base, move to plugins
 
 # 1.0
@@ -25,8 +38,6 @@
 	* better looking pagination (bootstrap) + configurable for each template (look: laravel)
 	* go to the last post
 	* select icon for the topic
-* plugin auto-update and check-version
-	* needs support from my-aac.org (plugins database)
 * remove tibiacom template, and include it as a plugin
 * add some strong password requirements when creating new account
 	* minimum one big letter, one small letter, digit and one special character?
@@ -40,6 +51,8 @@
 	* remove cache engines that are not supported by this version of PHP
 * remove signatures, creature images (make a separate plugins for them) - this way we save 2.5mb of space
 * automatic updater of the AAC files (like in WordPress)
+* plugin auto-update and check-version
+	* needs support from my-aac.org (plugins database)
 * remove gesior backward support
 * remove compat functions
 * remove $template['link_*']
@@ -72,26 +85,31 @@
 	* inside templates/mobile
 	* using Mobile_Detect.php library
 * new command to install the AAC from command line
+* support for .yml plugin file specification
 
 # x.x - At any time between (version not specified)
 * better news archive with search function (like on tibia.com)
 * guild wars management (issue #13 on github)
-* update account.management page to be more realistic (like on tibia.com)
-* update guilds page to be more realistic (like on tibia.com)
-* possibility to add extra cache engines with plugins
 * preferably configurable (enable/disable) forum TinyMCE editor
 * OTAdmin support in Admin Panel
-* two factor authentication for TFS 1.x
-* support for .yml plugin file specification
-* display password strength
-	* https://elboletaire.github.io/password-strength-meter/
 * apache2, nginx and lighttpd conf like in phpmyadmin
 * automated testing
 	* https://codeception.com/quickstart
 	* Travis CI
-* some interface for this would be nice to have (phpmyadmin commands/queries)
+* Mass Actions
+    * some interface for this would be nice to have (phpmyadmin commands/queries)
 	* https://otland.net/threads/phpmyadmin-commands-to-edit-database.7751/
-* migrations: option to downgrade the database
 * suggest name option in create character:
-* https://github.com/nubs/random-name-generator
+    * https://github.com/nubs/random-name-generator
 * server data editor (web based file manager that shows and allows to edit the data folder)
+
+# Plugin Ideas
+* First 100 (x) accounts receive points/pacc
+    * limit per IP
+
+# Template Ideas
+* add support for menus/color/blank in rest of templates
+* https://vikpe.org/archive/arcsin-web-templates/demo/beautiful-day-website-template/
+* https://templates.arcsin.se/demo/fluid-solution-website-template/
+* https://templates.arcsin.se/demo/transparentia-website-template/
+* http://www.css3templates.co.uk/templates/CSS3_skies/index.html

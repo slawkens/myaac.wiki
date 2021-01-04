@@ -13,10 +13,6 @@
 * separate polls & bugtracker from the base, move to plugins
 
 # 1.0
-* use Composer for additional libraries
-	* Twig 1.x
-	* PHPMailer 5.x
-	* semver
 * i18n support (issue #1 on github)
 	* use some web-based translation tools
 		* most preferably https://weblate.org

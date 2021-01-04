@@ -42,6 +42,7 @@
 * minimum PHP 7.0.0 required - use PHP 7 features
 	* remove cache engines that are not supported by this version of PHP
 * remove signatures, creature images (make a separate plugins for them) - this way we save 2.5mb of space
+* automatic updater of the AAC files (like in WordPress)
 * remove gesior backward support
 * remove compat functions
 * remove $template['link_*']
@@ -76,7 +77,6 @@
 * new command to install the AAC from command line
 
 # x.x - At any time between (version not specified)
-* automatic updater of the AAC files (like in WordPress)
 * better news archive with search function (like on tibia.com)
 * guild wars management (issue #13 on github)
 * update account.management page to be more realistic (like on tibia.com)

@@ -3,6 +3,7 @@
 ## 0.*
 
 * two factor authentication for TFS 1.x
+    * https://github.com/otland/forgottenserver/wiki/Two-factor-authentication
 * password strength meter for create account page
     * https://elboletaire.github.io/password-strength-meter/
     * https://css-tricks.com/password-strength-meter/

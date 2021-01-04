@@ -10,6 +10,9 @@
     * https://github.com/MorrisJobke/strengthify
 * better gallery with carousel
     * that is automatically generated from images in images/gallery folder (no need to upload)
+* upload image function to TinyMCE editor
+    * https://www.tiny.cloud/docs-4x/general-configuration-guide/upload-images/
+    * https://www.tiny.cloud/docs-4x/advanced/php-upload-handler/
 * load NPCs into file/cache or database, and disallow creating players with NPC names
 * flags/permissions editor as new tab in accounts editor
     * example flag (for reference): FLAG_CONTENT_MAILER

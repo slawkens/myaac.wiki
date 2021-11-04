@@ -4,7 +4,7 @@
 
 * two factor authentication for TFS 1.x
     * https://github.com/otland/forgottenserver/wiki/Two-factor-authentication
-* password strength meter for create account page
+* password strength meter for create account page (improves security)
     * https://elboletaire.github.io/password-strength-meter/
     * https://css-tricks.com/password-strength-meter/
     * https://github.com/MorrisJobke/strengthify
@@ -97,15 +97,17 @@
 * preferably configurable (enable/disable) forum TinyMCE editor
 * OTAdmin support in Admin Panel
 * apache2, nginx and lighttpd conf like in phpmyadmin
-* automated testing
+* automated testing & code testing
 	* https://codeception.com/quickstart
-	* Travis CI
+	* preferably move from Travis CI to GitHub Actions (better integration)
 * Mass Actions
     * some interface for this would be nice to have (phpmyadmin commands/queries)
 	* https://otland.net/threads/phpmyadmin-commands-to-edit-database.7751/
 * suggest name option in create character:
     * https://github.com/nubs/random-name-generator
 * server data editor (web based file manager that shows and allows to edit the data folder)
+* configurable items storage -> db (slower load&parse, better search) vs cache (faster load&parse, worse search)
+* Medoo is a very nice database framework (https://medoo.in/)
 
 # Plugin Ideas
 * First 100 (x) accounts receive points/pacc

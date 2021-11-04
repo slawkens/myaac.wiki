@@ -27,7 +27,7 @@ You can define the minimum version on which MyAAC plugin can be installed like t
 * added items.xml loader class and weapons.xml loader class, they're now saved in database, and you can use them in your plugin
 ## v0.7.0
 * moved template menus to database, they're now dynamically loaded
-## v0.8.0 (still in development)
+## v0.8.0 (current stable, master branch)
 * Admin Panel - Modules showed on Dashboard - for example can be statistics
 * colorful Menus:
 > possibility to define colors and "Open in New Tab" on Template Menus (needs to be supported by Template)
@@ -54,3 +54,5 @@ You can define the minimum version on which MyAAC plugin can be installed like t
 		* getPlayerLink($name, $generate = true)
 	* removed SQLquote and SQLquery from OTS_Base_DB
 	* Add optional $params param into log_append (will log arrays)
+## v0.9.0 (development version)
+(To be written)

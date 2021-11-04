@@ -1,4 +1,3 @@
-# Plugins
 MyAAC allows customisations with so called Plugins system.
 
 Plugins are distributed using .zip archives.

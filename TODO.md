@@ -1,5 +1,10 @@
 # MyAAC TODO
 
+This is a list of things that are planned for MyAAC.
+Everyone is welcome to pick one thing, implement it, and then create a PR (Pull Request).
+
+
+
 ## 0.*
 
 * two factor authentication for TFS 1.x
@@ -8,12 +13,15 @@
     * https://elboletaire.github.io/password-strength-meter/
     * https://css-tricks.com/password-strength-meter/
     * https://github.com/MorrisJobke/strengthify
+* add some strong password requirements when creating new account
+	* minimum one big letter, one small letter, digit and one special character?
+	* should be configurable
 * better gallery with carousel
     * that is automatically generated from images in images/gallery folder (no need to upload)
+* remove tibiacom template, use bootstrap
 * upload image function to TinyMCE editor
     * https://www.tiny.cloud/docs-4x/general-configuration-guide/upload-images/
     * https://www.tiny.cloud/docs-4x/advanced/php-upload-handler/
-* load NPCs into file/cache or database, and disallow creating players with NPC names
 * flags/permissions editor as new tab in accounts editor
     * example flag (for reference): FLAG_CONTENT_MAILER
     * after done: remember to remove "Website Access:" from account tab
@@ -21,14 +29,29 @@
 * cron job run every minute
     * this allows to gather players stats and make some graphs
     * HOOK_SERVER_STATUS_CHANGED
+* move gallery Class to libs/gallery.php
 * support duplicated vocation names with different ids
+  * dragon ball servers tends to have duplicates
 * kathrine tickets - show/hide
 * csrf token protection
 * guild wars support like in Gesior
 * move rest of the pages to Twig: lostaccount, etc.
 * separate polls & bugtracker from the base, move to plugins
+* cache: option to clear cache completely
+* change twig global config variable to config('name') function
+	* this fixes when config gets updated at run-time
+* change constants: BASE_URL to base_url(), USE_ACCOUNT_NAME to config
+* configurable:
+  * login_session_time
+  * login_fail_attempts
+  * login_fail_attempts
+  * account_identity = name,number,email
+* optimize plugins.php -> getHooks & getRoutes() merge
 
-# 1.0
+# v1.0
+
+v1.0 will be first full stable version, when all TODOs from v0.x will be implemented.
+
 * i18n support (issue #1 on github)
 	* use some web-based translation tools
 		* most preferably https://weblate.org
@@ -42,25 +65,18 @@
 	* better looking pagination (bootstrap) + configurable for each template (look: laravel)
 	* go to the last post
 	* select icon for the topic
-* remove tibiacom template, and include it as a plugin
-* add some strong password requirements when creating new account
-	* minimum one big letter, one small letter, digit and one special character?
-	* should be configurable
+	* forum - thread name instead of id in URL
 * change /characters/First+Second to /characters/First_Second
 * remove all copy-writed content
 
-# 2.0
-* use bootstrap (https://getbootstrap.com/) for front end elements
-* minimum PHP 7.0.0 required - use PHP 7 features
-	* remove cache engines that are not supported by this version of PHP
-* remove signatures, creature images (make a separate plugins for them) - this way we save 2.5mb of space
+# v2
+MyAAC v2 will be written completely from scratch using modern technologies.
+* use Bootstrap for front end elements
+* PHP 7.4 and above required - use PHP 7 & 8 features
 * automatic updater of the AAC files (like in WordPress)
 * plugin auto-update and check-version
 	* needs support from my-aac.org (plugins database)
-* remove gesior backward support
-* remove compat functions
-* remove $template['link_*']
-* folder restructure:
+* proposed structure of folders (to discuss):
 	* var/ (variable data - for logs, cache and data)
 	* config/
 	* bin/
@@ -70,15 +86,9 @@
 		* storage/ (all dynamic content like guild images)
 	* system/ (for php files, twig views, locales and other classess)
 		* views (old templates)
-* rename templates to themes as templates is meant to be used for twig templates
-* change gifts_system to shop_system configurable
-* move most used options in system/templates dir to separate directories (more transparent)
-* move database fields to separate tables without modifing the OTServ schema (myaac_accounts, myaac_players)
+* use separate tables without modifing the OTServ schema (myaac_accounts, myaac_players)
 * fundamental changes in Twig:
 	* add option to write themes in Twig
-	* change twig global config variable to config('name') function
-		* this fixes when config gets updated at run-time
-	* change constants: BASE_URL to base_url(), USE_ACCOUNT_NAME to config
 * make use of Model/View/Controller (MVC) approach
 	* use some modern and fast Routing library
 		* most preferably this one (inspired by Laravel) - https://github.com/skipperbent/simple-php-router
@@ -89,7 +99,6 @@
 	* inside templates/mobile
 	* using Mobile_Detect.php library
 * new command to install the AAC from command line
-* support for .yml plugin file specification
 
 # x.x - At any time between (version not specified)
 * better news archive with search function (like on tibia.com)

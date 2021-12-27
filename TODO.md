@@ -1,10 +1,16 @@
 # MyAAC TODO
 
 This is a list of things that are planned for MyAAC.
-Everyone is welcome to pick one thing, implement it, and then create a PR (Pull Request).
+Everyone is welcome to pick anything, implement it, and then create a PR (Pull Request).
 
+Please follow some basic rules
 
-
+## High Priority (ASAP)
+* something is wrong with nickname checking, it allows some special characters to be inserted into database
+    * it has been reported by Discord user: anyeor#2665
+* there is problem with finding config.lua on linux
+    * problem with permissions
+    * :: file_exists(config.lua) returns false, even though the file exists
 ## 0.*
 
 * two factor authentication for TFS 1.x

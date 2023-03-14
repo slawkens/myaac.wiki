@@ -6,11 +6,20 @@ Everyone is welcome to pick anything, implement it, and then create a PR (Pull R
 Please follow some basic rules
 
 ## High Priority (ASAP)
-* something is wrong with nickname checking, it allows some special characters to be inserted into database
-    * it has been reported by Discord user: anyeor#2665
-* there is problem with finding config.lua on linux
-    * problem with permissions
-    * :: file_exists(config.lua) returns false, even though the file exists
+### There is problem with finding config.lua on linux
+It's a problem with permissions
+file_exists(config.lua) returns false, even though the file exists
+
+The current solution is to set execute flags on every folder above ots path
+So if your config.lua (server) is located in: /home/myuser/forgottenserver/config.lua, then you need to execute following commands:
+```
+chmod +x /home
+chmod +x /home/myuser
+chmod +x /home/myuser/forgottenserver
+```
+
+And then refresh the installation page again and follow the instructions.
+
 ## 0.*
 
 * two factor authentication for TFS 1.x
@@ -25,22 +34,15 @@ Please follow some basic rules
 * better gallery with carousel
     * that is automatically generated from images in images/gallery folder (no need to upload)
 * remove original game template, use bootstrap
-* upload image function to TinyMCE editor
-    * https://www.tiny.cloud/docs-4x/general-configuration-guide/upload-images/
-    * https://www.tiny.cloud/docs-4x/advanced/php-upload-handler/
 * flags/permissions editor as new tab in accounts editor
     * example flag (for reference): FLAG_CONTENT_MAILER
     * after done: remember to remove "Website Access:" from account tab
 * maybe we can move serverInfo page to database (Pages) so it can be edited in Admin Panel (check how far possible)
-* cron job run every minute
-    * this allows to gather players stats and make some graphs
-    * HOOK_SERVER_STATUS_CHANGED
 * move gallery Class to libs/gallery.php
 * support duplicated vocation names with different ids
   * dragon ball servers tends to have duplicates
 * kathrine tickets - show/hide
 * CSRF token protection
-* guild wars support like in Gesior
 * move rest of the pages to Twig: lostaccount, etc.
 * separate polls & bugtracker from the base, move to plugins
 * cache: option to clear cache completely
@@ -52,11 +54,8 @@ Please follow some basic rules
   * login_fail_attempts
   * login_fail_attempts
   * account_identity = name,number,email
-* optimize plugins.php -> getHooks & getRoutes() merge
 * headless install, with console command
-* move website from WordPress to github.io
-* move demo to separate VPS and allow login to Admin Panel
-    * so users can login and see everything in action
+* move website from WordPress to github.io or readthedocs.org
 * WordPress: Insert Headers and Footers
     * nice example how to inserrt to head, body from Admin Panel
     * can be used to insert Google Analytics tags, HotJar, etc.
@@ -115,31 +114,21 @@ MyAAC v2 will be written completely from scratch using modern technologies.
 
 # x.x - At any time between (version not specified)
 * better news archive with search function (like on the original game website)
-* guild wars management (issue #13 on github)
 * new lostaccount interface
     * that allows recover by email address
     * look on original game website, they got something there
 * preferably configurable (enable/disable) forum TinyMCE editor
-* OTAdmin support in Admin Panel
 * Export list of plugins as .json or .txt
 * apache2, nginx and lighttpd conf like in phpmyadmin
 * automated testing & code testing
 	* https://codeception.com/quickstart
 	* preferably move from Travis CI to GitHub Actions (better integration)
-* Mass Actions
-    * some interface for this would be nice to have (phpmyadmin commands/queries)
-	* https://otland.net/threads/phpmyadmin-commands-to-edit-database.7751/
 * suggest name option in create character:
     * https://github.com/nubs/random-name-generator
 * server data editor (web based file manager that shows and allows to edit the data folder)
 * configurable items storage -> db (slower load&parse, better search) vs cache (faster load&parse, worse search)
-* Medoo is a very nice database framework (https://medoo.in/)
-* Znote has done nice Powergamers script, let's port it to MyAAC
-    * https://github.com/Znote/ZnoteAAC/blob/v2/Lua/TFS_10/revscriptsys/player_history.lua
 * better looking email templates
 * Achievements System
-* Show somewhere all Open Source libraries we are using
-    * Preferably in Admin Panel
 
 # Plugin Ideas
 * First 100 (x) accounts receive points/pacc

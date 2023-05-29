@@ -54,5 +54,38 @@ You can define the minimum version on which MyAAC plugin can be installed like t
 		* getPlayerLink($name, $generate = true)
 	* removed SQLquote and SQLquery from OTS_Base_DB
 	* Add optional $params param into log_append (will log arrays)
+## v0.8.9
+* add PLUGINS dir to twig paths
+> you can now include twig template inside your plugins folder
+`$twig->display('your-plugin/example.html.twig');`
+* plugins folder is now accessible from public, you can place assets there
+* added tables.headline.html.twig
 ## v0.9.0 (development version)
-(To be written)
+* new routing engine. Added plugin routes
+```json
+"routes": {
+	"First Route": {
+		"pattern": "/YourAwesomePage/{name:string}/{page:int}",
+		"file": "plugins/your-plugin/your-awesome-page.php",
+		"method": "GET",
+		"priority": "130"
+	},
+	"Redirect Example": {
+		"redirect_from": "/redirectExample",
+		"redirect_to": "account/manage"
+	}
+}
+```
+* option to disable/enable plugin in admin panel by prepending "disabled." in plugin json file
+* comments are now not allowed inside plugin json file (php style). Added in version v0.8.0
+* new functions
+	* Cache::remember($key, $ttl, $callback)
+	* getBanReason($reasonId), getBanType($typeId)
+	* getChangelogType($v), getChangelogWhere($v)
+	* getPlayerNameByAccount($id)
+	* Outfits_loadfromXML(), Mounts_loadfromXML()
+	* left($str, $length), right($str, $length), between($x, $lim1, $lim2), truncate($string, $length)
+	* getCreatureImgPath($creature), getItemRarity($chance)
+	* getAccountLoginByLabel
+	* getGuildNameById($id), getGuildLogoById($id)
+	* camelCaseToUnderscore($input), removeIfFirstSlash(&$text)

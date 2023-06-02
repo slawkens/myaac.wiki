@@ -54,12 +54,16 @@ You can define the minimum version on which MyAAC plugin can be installed like t
 		* getPlayerLink($name, $generate = true)
 	* removed SQLquote and SQLquery from OTS_Base_DB
 	* Add optional $params param into log_append (will log arrays)
+## 0.8.8
+* updated Twig from version 1.x to 2.x (v2.15.4)
 ## v0.8.9
 * add PLUGINS dir to twig paths
 > you can now include twig template inside your plugins folder
 `$twig->display('your-plugin/example.html.twig');`
 * plugins folder is now accessible from public, you can place assets there
 * added tables.headline.html.twig
+## 0.8.10
+* allow pages to be placed in templates folder
 ## v0.9.0 (development version)
 * new routing engine. Added plugin routes
 ```json

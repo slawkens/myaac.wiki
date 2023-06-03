@@ -1,1 +1,1 @@
-Welcome to the myaac wiki!
+Wiki/docs has been moved to https://docs.my-aac.org
